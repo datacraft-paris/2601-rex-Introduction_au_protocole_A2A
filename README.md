@@ -2,47 +2,11 @@
   <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
 </p>
 
-# Nom de l'Atelier - dd/mm/YYYY
+# REX - Introduction au protocole Agents 2 Agents - 12/01/2026
 
-Texte d'introduction et de présentation succinct du contenu de l'atelier. 
+Présentation effectuée par M. [Laurent Veyssier](https://www.linkedin.com/in/laurentveyssier/), ingénieur IA freelance et membre du club datacraft. 
 
-## Index
-- lien vers sous-section 00
-- lien vers sous-section 01
-- lien vers sous-section 02
-...
-
-## Objectifs d'apprentissage
-
-- Objectif d'apprentissage 00
-- Objectif d'apprentissage 01
-- Objectif d'apprentissage 02 
-...
-
-## Structure de l'atelier
-
-...
-
-## Liens et ressources pertinentes
-
-...
-
-## Installation
-
-...
-
-## Exercices
-
-Liens vers les notebooks `.ipynb` en FR
-- Facile
-- Intermédiaire
-- Difficile
-
-## Correction 
-
-> Lien vers correction 
-
-## Contribuer 
+[Accéder à la présentation](./2601-rex-introToA2A.pdf)
 
 
 
